@@ -32,20 +32,6 @@ npm run preview
 
 `npm test` führt die Tests aus. `npm run build` erstellt die Produktionsdateien im Verzeichnis `dist/`; `npm run preview` startet einen lokalen Server für diesen Build.
 
-## Öffentlich bereitstellen
-
-Ja. Nach dem Build kann LinkQR als statische Website unter einer öffentlichen HTTPS-Adresse geöffnet werden. Für einen statischen Hosting-Anbieter genügt in der Regel der Inhalt von `dist/`; die konkrete Adresse stellt der Anbieter bereit.
-
-Für eine GitHub-Pages-Projektseite unter `https://<konto>.github.io/<repository-name>/` muss Vite den Repository-Pfad als Basis verwenden. Ersetze den Beispielnamen durch den tatsächlichen Repository-Namen:
-
-```sh
-npm run build -- --base=/repository-name/
-```
-
-Anschließend muss der erzeugte Inhalt aus `dist/` über einen GitHub-Pages-Deployment-Workflow veröffentlicht werden (in den Repository-Einstellungen unter **Settings → Pages** als Quelle **GitHub Actions** wählen). In diesem Projekt ist derzeit noch kein Deployment-Workflow eingerichtet. Für eine Website, die an der Domain-Wurzel liegt, etwa `https://<konto>.github.io/`, reicht der normale Build mit `npm run build`.
-
-Der Build-Befehl allein veröffentlicht nichts: Erst nach dem Hochladen in ein eigenes GitHub-Repository und dem Einrichten der Pages-Bereitstellung erhält die Seite eine öffentliche URL. Dieses README erstellt oder veröffentlicht kein Repository.
-
 ## Technologie
 
 - [Vite](https://vite.dev/) für Entwicklung und Produktions-Build
