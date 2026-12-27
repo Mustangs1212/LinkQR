@@ -128,7 +128,7 @@ export const translations = {
           {
             heading: 'Entwurf und Anbieterangaben',
             paragraphs: [
-              'Dieser Text ist ein Arbeitsentwurf, keine Rechtsberatung und keine Zusicherung rechtlicher Konformität. Vor Veröffentlichung ergänzen: [[Anbieter / Betreiber]], [[Kontaktadresse]], [[geltende Rechtsordnung]] und [[Datum des Inkrafttretens]].',
+              'Dieser Text ist ein Arbeitsentwurf, keine Rechtsberatung und keine Zusicherung rechtlicher Konformität. Vor Veröffentlichung ergänzen: [[Anbieter / Betreiber]], [[Kontakt-E-Mail]], [[postalische Kontaktanschrift]], [[geltende Rechtsordnung]] und [[Datum des Inkrafttretens]].',
             ],
           },
           {
@@ -312,7 +312,7 @@ export const translations = {
           {
             heading: 'Draft and provider details',
             paragraphs: [
-              'This text is a working draft, not legal advice and not a guarantee of legal compliance. Complete before publication: [[provider/operator]], [[contact address]], [[governing jurisdiction]], and [[effective date]].',
+              'This text is a working draft, not legal advice and not a guarantee of legal compliance. Complete before publication: [[provider/operator]], [[contact email]], [[postal contact address]], [[governing jurisdiction]], and [[effective date]].',
             ],
           },
           {
@@ -496,7 +496,7 @@ export const translations = {
           {
             heading: 'Taslak ve sağlayıcı bilgileri',
             paragraphs: [
-              'Bu metin bir çalışma taslağıdır; hukuki danışmanlık veya mevzuata uygunluk garantisi değildir. Yayımlamadan önce doldurun: [[sağlayıcı/işletmeci]], [[iletişim adresi]], [[geçerli hukuk düzeni]] ve [[yürürlük tarihi]].',
+              'Bu metin bir çalışma taslağıdır; hukuki danışmanlık veya mevzuata uygunluk garantisi değildir. Yayımlamadan önce doldurun: [[sağlayıcı/işletmeci]], [[iletişim e-postası]], [[posta iletişim adresi]], [[geçerli hukuk düzeni]] ve [[yürürlük tarihi]].',
             ],
           },
           {
@@ -680,7 +680,7 @@ export const translations = {
           {
             heading: 'Borrador y datos del proveedor',
             paragraphs: [
-              'Este texto es un borrador de trabajo, no es asesoramiento jurídico ni garantiza el cumplimiento legal. Completa antes de publicarlo: [[proveedor/operador]], [[dirección de contacto]], [[jurisdicción aplicable]] y [[fecha de entrada en vigor]].',
+              'Este texto es un borrador de trabajo, no es asesoramiento jurídico ni garantiza el cumplimiento legal. Completa antes de publicarlo: [[proveedor/operador]], [[correo electrónico de contacto]], [[dirección postal de contacto]], [[jurisdicción aplicable]] y [[fecha de entrada en vigor]].',
             ],
           },
           {
